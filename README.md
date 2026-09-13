@@ -1,6 +1,8 @@
-#  C++ Problem Solving & Data Structures 
+#  C++ Problem Solving & Data Structures Journey
 
-This repository serves as a personal log of my ongoing journey to master algorithms, data structures, control flow, and Object-Oriented Programming (OOP) concepts in C++. Here, I document my solutions to various programming challenges, tracking my progress toward writing clean, efficient, and well-structured code.
+This repository serves as a continuous log of my journey in mastering algorithms, data structures, control flow, and **Object-Oriented Programming (OOP)** concepts using **C++**.
+
+Here, I document my solutions to various programming challenges, tracking my progress as I build clean, efficient, and well-structured code.
 
 ---
 
@@ -8,15 +10,16 @@ This repository serves as a personal log of my ongoing journey to master algorit
 
 | Section | Topic / Key Concepts | Status |
 | :--- | :--- | :--- |
-| **📁 Task1** | Basic C++ Operations, Variables & Setup | Completed |
-| **📁 Task2** | Conditions & Intermediate Logic | Completed |
-| **📁 Task3** | Math Problems, Arrays & Primes | Completed |
-| **📁 Task4-OOP** | Object-Oriented Programming Fundamentals | Completed |
-| **📁 Task5-OOPI(PART2)** | Object-Oriented Programming (Part 2) | Completed |
-| **📁 Task6-OOP(PART3)** | Operator Overloading, Custom Exceptions & Polymorphism | Completed |
-| **📁 Task7-CustomVector** | Custom ArrayList / Vector Implementation from Scratch | Completed |
-| **📁 if-statement-and-loop-questions** | Control Flow, Conditionals & Loops | Completed |
-| **📁 RectangleArea** | Practical Geometry Application | Completed |
+| ** Task1** | Basic C++ Operations, Variables & Setup | Completed |
+| ** Task2** | Conditions & Intermediate Logic | Completed |
+| ** Task3** | Math Problems, Arrays & Primes | Completed |
+| ** Task4-OOP** | Object-Oriented Programming Fundamentals | Completed |
+| ** Task5-OOPI(PART2)** | Object-Oriented Programming (Part 2) | Completed |
+| ** Task6-OOP(PART3)** | Operator Overloading, Custom Exceptions & Polymorphism | Completed |
+| ** Task7-CustomVector** | Custom ArrayList / Vector Implementation from Scratch | Completed |
+| ** Task8-LinkedList** | Singly Linked List Data Structure Implementation | Completed |
+| ** if-statement-and-loop-questions** | Control Flow, Conditionals & Loops | Completed |
+| ** RectangleArea** | Practical Geometry Application | Completed |
 
 ---
 
@@ -73,10 +76,18 @@ Advanced Object-Oriented Programming exercises covering operator overload, custo
 ---
 
 ###  Task 7 (Custom Vector / ArrayList from Scratch)
-Building a dynamic array data structure from scratch using raw pointers and memory management:
-* **Find (`find`)** — Linear search algorithm to return index or check element existence.
-* **Remove From Index (`removeAt`)** — Dynamic element removal with left-shifting index adjustment.
-* **Copy Constructor** — Deep copying mechanism to safely duplicate dynamic memory allocated arrays without pointer aliasing.
+Building a dynamic array data structure from scratch using raw pointers, dynamic memory management, and C++ OOP principles:
+* **Find (`find`)** — Linear search algorithm to return the element index or verify its existence.
+* **Remove From Index (`removeAt`)** — Dynamic element removal with left-shifting memory adjustment and size management.
+* **Copy Constructor** — Deep copying mechanism to safely duplicate dynamic memory allocated arrays, preventing pointer aliasing and dangling references.
+
+---
+
+###  Task 8 (Singly Linked List Implementation)
+Building a pointer-based dynamic data structure from scratch:
+* **Insertion & Deletion Operations** — Implemented `addFirst`, `addLast`, `insertAt`, `deleteFirst`, `deleteLast`, and `deleteAt`.
+* **Aggregations & Analytics** — Methods for `getSize`, `getSum`, `getMax`, `getMin`, and element-level `getFrequency`.
+* **Utility & Cleanup Algorithms** — Duplicate removal (`removeDuplicates`), sorted verification (`isSorted`), positional access (`getValueAt`, `getIndexOf`), and dynamic memory clearing via `clear()` destructor.
 
 ---
 
@@ -88,4 +99,5 @@ Practical problems focused on iterations and conditional flows:
 * **K. Divisors** — Integer factorization and divisor printing.
 * **L. GCD** — Euclidean-style common divisor discovery.
 * **N. Numbers Histogram** — Pattern rendering with nested loops.
+
 
