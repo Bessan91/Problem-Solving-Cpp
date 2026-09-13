@@ -10,16 +10,16 @@ Here, I document my solutions to various programming challenges, tracking my pro
 
 | Section | Topic / Key Concepts | Status |
 | :--- | :--- | :--- |
-| ** Task1** | Basic C++ Operations, Variables & Setup | Completed |
-| ** Task2** | Conditions & Intermediate Logic | Completed |
-| ** Task3** | Math Problems, Arrays & Primes | Completed |
-| ** Task4-OOP** | Object-Oriented Programming Fundamentals | Completed |
-| ** Task5-OOPI(PART2)** | Object-Oriented Programming (Part 2) | Completed |
-| ** Task6-OOP(PART3)** | Operator Overloading, Custom Exceptions & Polymorphism | Completed |
-| ** Task7-CustomVector** | Custom ArrayList / Vector Implementation from Scratch | Completed |
-| ** Task8-LinkedList** | Singly Linked List Data Structure Implementation | Completed |
-| ** if-statement-and-loop-questions** | Control Flow, Conditionals & Loops | Completed |
-| ** RectangleArea** | Practical Geometry Application | Completed |
+| **Task1** | Basic C++ Operations, Variables & Setup | Completed |
+| **Task2** | Conditions & Intermediate Logic | Completed |
+| **Task3** | Math Problems, Arrays & Primes | Completed |
+| **Task4-OOP** | Object-Oriented Programming Fundamentals | Completed |
+| **Task5-OOPI(PART2)** | Object-Oriented Programming (Part 2) | Completed |
+| **Task6-OOP(PART3)** | Operator Overloading, Custom Exceptions & Polymorphism | Completed |
+| **Task7-CustomVector** | Custom ArrayList / Vector Implementation from Scratch | Completed |
+| **Task8-LinkedList** | Singly Linked List Data Structure Implementation | Completed |
+| **if-statement-and-loop-questions** | Control Flow, Conditionals & Loops | Completed |
+| **RectangleArea** | Practical Geometry Application | Completed |
 
 ---
 
